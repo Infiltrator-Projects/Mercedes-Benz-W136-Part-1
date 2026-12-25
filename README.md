@@ -4,6 +4,14 @@
 
 ![Mercedes-Benz W136 · Part 1](previewimage.png)
 
+## History
+
+At the Berlin motor show in February 1936, Mercedes-Benz presented two cars with the same nominal engine capacity and very different layouts. The **170 V** carried its engine at the front, *vorn* in German. The 170 H carried it at the rear, *hinten*. The letter on the boot told a buyer where to look for the engine.
+
+The front-engined car used a 1.7-litre four-cylinder engine and a distinctive X-shaped tubular frame. Separate bodywork allowed Mercedes-Benz to offer an unusually wide choice. Two- and four-door saloons shared the catalogue with open tourers, cabriolets and a roadster. A small delivery van put the same mechanical components to work for tradespeople.
+
+The 170 VG was a response to very different circumstances. A gas generator allowed it to run on charcoal when petrol was scarce. By the time wartime production of the regular 170 V ceased in November 1942, Mercedes-Benz had built more than 91,000 examples.
+
 ## Installation
 
 1. [Download 900000136.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-W136-Part-1/raw/refs/heads/main/production/900000136.zip).
