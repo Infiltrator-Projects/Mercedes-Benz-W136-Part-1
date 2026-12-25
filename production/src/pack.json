@@ -1,0 +1,596 @@
+{
+  "id": "900000136",
+  "repo": "Mercedes-Benz-W136-Part-1",
+  "pack": "W136-Part-1",
+  "series": 136,
+  "brand": "MB",
+  "mark": "W136",
+  "title": "Mercedes-Benz W136 · Part 1",
+  "note": "Mercedes-Benz W136 · Part 1 covers 11 configurations with in-game availability spanning 1936–1943. Individual variants retain their own years, power, speed, weight and capacity.",
+  "description": "Mercedes-Benz W136 · Part 1 covers 11 configurations with in-game availability spanning 1936–1943. Individual variants retain their own years, power, speed, weight and capacity.",
+  "tags": [
+    "2",
+    "3"
+  ],
+  "gears": 4,
+  "rpm": 20,
+  "cylinders": 4,
+  "vehicles": {
+    "w136_170v_2dr": {
+      "name": "Mercedes-Benz 170 V (W136) - Two-door Saloon",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.45346 0.84700 1.90400",
+        "$LIGHT_FORWARD -0.45346 0.84700 1.90400",
+        "$LIGHT_BACKWARD 0.50086 0.59000 -2.02500",
+        "$LIGHT_BACKWARD -0.50086 0.59000 -2.02500",
+        "$NAME_STR \"Mercedes-Benz 170 V (W136) - Two-door Saloon\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 108",
+        "$MOVEMENT_POWER_KW 28",
+        "$MOVEMENT_EMPTY_WEIGHT 1.100",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1936 1940",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 108,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gears": [
+        21.6,
+        45.36,
+        75.6,
+        108.0
+      ],
+      "source": {
+        "main": "570bcf364a41a4a348a32824",
+        "lod1": "7d40b62697fce049bbba39c0"
+      }
+    },
+    "w136_170v_1936": {
+      "name": "Mercedes-Benz 170 V (W136) [1936-1942]",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.45346 0.84700 1.90400",
+        "$LIGHT_FORWARD -0.45346 0.84700 1.90400",
+        "$LIGHT_BACKWARD 0.50086 0.59000 -2.02500",
+        "$LIGHT_BACKWARD -0.50086 0.59000 -2.02500",
+        "$NAME_STR \"Mercedes-Benz 170 V (W136) [1936-1942]\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 108",
+        "$MOVEMENT_POWER_KW 28",
+        "$MOVEMENT_EMPTY_WEIGHT 1.100",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1936 1942",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 108,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gears": [
+        21.6,
+        45.36,
+        75.6,
+        108.0
+      ],
+      "source": {
+        "main": "47a49851d3a488b064c9519a",
+        "lod1": "4f91f5b2e9d84935bd0f7efe"
+      }
+    },
+    "w136_170v_roadster": {
+      "name": "Mercedes-Benz 170 V (W136) - Roadster",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.45346 0.84700 1.84400",
+        "$LIGHT_FORWARD -0.45346 0.84700 1.84400",
+        "$LIGHT_BACKWARD 0.50086 0.59000 -1.96500",
+        "$LIGHT_BACKWARD -0.50086 0.59000 -1.96500",
+        "$NAME_STR \"Mercedes-Benz 170 V (W136) - Roadster\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 108",
+        "$MOVEMENT_POWER_KW 28",
+        "$MOVEMENT_EMPTY_WEIGHT 1.100",
+        "$RESOURCE_CAPACITY 2",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1936 1940",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 108,
+      "siren": false,
+      "paint": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "gears": [
+        16.166,
+        41.784,
+        72.821,
+        108
+      ],
+      "source": {
+        "main": "58e0a04643b4f88a53cc1f5b",
+        "lod1": "eb3338688ce129983a64d790"
+      }
+    },
+    "w136_170v_tourer_2dr": {
+      "name": "Mercedes-Benz 170 V (W136) - Two-door Tourer",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.45346 0.84700 1.90400",
+        "$LIGHT_FORWARD -0.45346 0.84700 1.90400",
+        "$LIGHT_BACKWARD 0.50086 0.59000 -2.02500",
+        "$LIGHT_BACKWARD -0.50086 0.59000 -2.02500",
+        "$NAME_STR \"Mercedes-Benz 170 V (W136) - Two-door Tourer\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 108",
+        "$MOVEMENT_POWER_KW 28",
+        "$MOVEMENT_EMPTY_WEIGHT 1.100",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1936 1937",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 108,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gears": [
+        16.166,
+        41.784,
+        72.821,
+        108
+      ],
+      "source": {
+        "main": "9c0f3676d1a8a501cef5ef35",
+        "lod1": "90b017d18d7c6ad70931fa43"
+      }
+    },
+    "w136_170v_cabriolet_a": {
+      "name": "Mercedes-Benz 170 V (W136) - Cabriolet A",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.45346 0.84700 1.90400",
+        "$LIGHT_FORWARD -0.45346 0.84700 1.90400",
+        "$LIGHT_BACKWARD 0.50086 0.59000 -2.02500",
+        "$LIGHT_BACKWARD -0.50086 0.59000 -2.02500",
+        "$NAME_STR \"Mercedes-Benz 170 V (W136) - Cabriolet A\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 108",
+        "$MOVEMENT_POWER_KW 28",
+        "$MOVEMENT_EMPTY_WEIGHT 1.100",
+        "$RESOURCE_CAPACITY 2",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1936 1941",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 108,
+      "siren": false,
+      "paint": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "gears": [
+        21.6,
+        45.36,
+        75.6,
+        108.0
+      ],
+      "source": {
+        "main": "523b40562eeed78f350db55d",
+        "lod1": "21acf461fd6d5a1acea777b5"
+      }
+    },
+    "w136_170v_cabriolet_b": {
+      "name": "Mercedes-Benz 170 V (W136) - Cabriolet B",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.45346 0.84700 1.90400",
+        "$LIGHT_FORWARD -0.45346 0.84700 1.90400",
+        "$LIGHT_BACKWARD 0.50086 0.59000 -2.02500",
+        "$LIGHT_BACKWARD -0.50086 0.59000 -2.02500",
+        "$NAME_STR \"Mercedes-Benz 170 V (W136) - Cabriolet B\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 108",
+        "$MOVEMENT_POWER_KW 28",
+        "$MOVEMENT_EMPTY_WEIGHT 1.160",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1936 1941",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 108,
+      "siren": false,
+      "paint": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "gears": [
+        21.6,
+        45.36,
+        75.6,
+        108.0
+      ],
+      "source": {
+        "main": "c4ce0938c592c7c7d0ebb22e",
+        "lod1": "339663ed6633d17527672e59"
+      }
+    },
+    "w136_170v_cabriolet_saloon": {
+      "name": "Mercedes-Benz 170 V (W136) - Cabriolet Saloon",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.45346 0.84700 1.90400",
+        "$LIGHT_FORWARD -0.45346 0.84700 1.90400",
+        "$LIGHT_BACKWARD 0.50086 0.59000 -2.02500",
+        "$LIGHT_BACKWARD -0.50086 0.59000 -2.02500",
+        "$NAME_STR \"Mercedes-Benz 170 V (W136) - Cabriolet Saloon\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 108",
+        "$MOVEMENT_POWER_KW 28",
+        "$MOVEMENT_EMPTY_WEIGHT 1.160",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1936 1941",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 108,
+      "siren": false,
+      "paint": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "gears": [
+        21.6,
+        45.36,
+        75.6,
+        108.0
+      ],
+      "source": {
+        "main": "c4ce0938c592c7c7d0ebb22e",
+        "lod1": "339663ed6633d17527672e59"
+      }
+    },
+    "w136_170v_delivery_van_1936": {
+      "name": "Mercedes-Benz 170 V (W136) - Delivery Van [1936-1942]",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.45346 0.84700 2.04400",
+        "$LIGHT_FORWARD -0.45346 0.84700 2.04400",
+        "$LIGHT_BACKWARD 0.50086 0.59000 -2.16500",
+        "$LIGHT_BACKWARD -0.50086 0.59000 -2.16500",
+        "$NAME_STR \"Mercedes-Benz 170 V (W136) - Delivery Van [1936-1942]\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 95",
+        "$MOVEMENT_POWER_KW 28",
+        "$MOVEMENT_EMPTY_WEIGHT 1.250",
+        "$RESOURCE_CAPACITY 0.5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_COVERED",
+        "$AVAILABLE 1936 1942",
+        "$COUNTRY 39003"
+      ],
+      "count": 6,
+      "speed": 95,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gears": [
+        14.22,
+        36.755,
+        64.056,
+        95
+      ],
+      "source": {
+        "main": "62ef74796f6c582e7c3952e8",
+        "lod1": "0faff322c27c955d725b54d5"
+      }
+    },
+    "w136_170v_tourer_4dr": {
+      "name": "Mercedes-Benz 170 V (W136) - Four-door Tourer",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.45346 0.84700 1.90400",
+        "$LIGHT_FORWARD -0.45346 0.84700 1.90400",
+        "$LIGHT_BACKWARD 0.50086 0.59000 -2.02500",
+        "$LIGHT_BACKWARD -0.50086 0.59000 -2.02500",
+        "$NAME_STR \"Mercedes-Benz 170 V (W136) - Four-door Tourer\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 108",
+        "$MOVEMENT_POWER_KW 28",
+        "$MOVEMENT_EMPTY_WEIGHT 1.140",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1938 1941",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 108,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gears": [
+        16.166,
+        41.784,
+        72.821,
+        108
+      ],
+      "source": {
+        "main": "d86ead6ef0d3b37fd6fb69c0",
+        "lod1": "9a626d3b597e52941027b10d"
+      }
+    },
+    "w136_170vs_sports_roadster": {
+      "name": "Mercedes-Benz 170 VS (W136) - Sports Roadster",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.45346 0.84700 1.84400",
+        "$LIGHT_FORWARD -0.45346 0.84700 1.84400",
+        "$LIGHT_BACKWARD 0.50086 0.59000 -1.96500",
+        "$LIGHT_BACKWARD -0.50086 0.59000 -1.96500",
+        "$NAME_STR \"Mercedes-Benz 170 VS (W136) - Sports Roadster\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 110",
+        "$MOVEMENT_POWER_KW 37",
+        "$MOVEMENT_EMPTY_WEIGHT 1.000",
+        "$RESOURCE_CAPACITY 2",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1938 1939",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 110,
+      "siren": false,
+      "paint": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "gears": [
+        16.465,
+        42.558,
+        74.17,
+        110
+      ],
+      "source": {
+        "main": "58e0a04643b4f88a53cc1f5b",
+        "lod1": "eb3338688ce129983a64d790"
+      }
+    },
+    "w136_170vg": {
+      "name": "Mercedes-Benz 170 VG (W136)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.45346 0.84700 1.90400",
+        "$LIGHT_FORWARD -0.45346 0.84700 1.90400",
+        "$LIGHT_BACKWARD 0.50086 0.59000 -2.02500",
+        "$LIGHT_BACKWARD -0.50086 0.59000 -2.02500",
+        "$NAME_STR \"Mercedes-Benz 170 VG (W136)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 80",
+        "$MOVEMENT_POWER_KW 16",
+        "$MOVEMENT_EMPTY_WEIGHT 1.240",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1939 1943",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 80,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gears": [
+        11.975,
+        30.951,
+        53.942,
+        80
+      ],
+      "source": {
+        "main": "d516e49c5bdd82988116e22c",
+        "lod1": "320717637e43d749fd815199"
+      }
+    }
+  },
+  "paints": {
+    "0": {
+      "rgb": "284c48",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "1": {
+      "rgb": "e4dcc7",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "2": {
+      "rgb": "8c2527",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "3": {
+      "rgb": "314764",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "4": {
+      "rgb": "9d9d94",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "5": {
+      "rgb": "313236",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "6": {
+      "rgb": "284c48",
+      "service": 0,
+      "seams": [
+        0.307,
+        0.638
+      ]
+    },
+    "7": {
+      "rgb": "e4dcc7",
+      "service": 0,
+      "seams": [
+        0.307,
+        0.638
+      ]
+    },
+    "8": {
+      "rgb": "8c2527",
+      "service": 0,
+      "seams": [
+        0.307,
+        0.638
+      ]
+    },
+    "9": {
+      "rgb": "314764",
+      "service": 0,
+      "seams": [
+        0.307,
+        0.638
+      ]
+    },
+    "10": {
+      "rgb": "9d9d94",
+      "service": 0,
+      "seams": [
+        0.307,
+        0.638
+      ]
+    },
+    "11": {
+      "rgb": "313236",
+      "service": 0,
+      "seams": [
+        0.307,
+        0.638
+      ]
+    }
+  }
+}
