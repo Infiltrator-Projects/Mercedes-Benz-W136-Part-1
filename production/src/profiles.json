@@ -1,0 +1,49 @@
+{
+  "kind": "car",
+  "map": {
+    "w136_170v_2dr": "x136",
+    "w136_170v_1936": "x136",
+    "w136_170v_roadster": "x136",
+    "w136_170v_tourer_2dr": "x136",
+    "w136_170v_cabriolet_a": "x136",
+    "w136_170v_cabriolet_b": "x136",
+    "w136_170v_cabriolet_saloon": "x136",
+    "w136_170v_delivery_van_1936": "x136",
+    "w136_170v_tourer_4dr": "x136",
+    "w136_170vs_sports_roadster": "x136",
+    "w136_170vg": "x136"
+  },
+  "profiles": {
+    "x136": {
+      "side": [
+        98,
+        83,
+        25,
+        77,
+        41,
+        61,
+        45,
+        48,
+        97,
+        44,
+        108,
+        28,
+        123,
+        24,
+        166,
+        24,
+        183,
+        28,
+        193,
+        44,
+        198,
+        58,
+        220,
+        76
+      ],
+      "references": [
+        "https://www.mercedesman.ru/en/E-Class"
+      ]
+    }
+  }
+}
